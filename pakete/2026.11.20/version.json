@@ -1,0 +1,16 @@
+{
+ "version": "2026.11.20",
+ "erstellt": "2026-11-26",
+ "hinweise": "kleinere Erweiterungen und bugfixes",
+ "nur_update": true,
+ "veroeffentlicht": "2026-11-26T07:51:13",
+ "dateien": {
+  "update": {
+   "datei": "Cockpit-Update-2026.11.20.zip.enc",
+   "url": "https://raw.githubusercontent.com/FDL-CRM/cockpit-update/main/pakete/2026.11.20/Cockpit-Update-2026.11.20.zip.enc",
+   "sha256": "a96b4bf0f5b09ff32a3efd8972e1741ab6757f74b874300e7ece2637f6206b5d",
+   "bytes": 1122944,
+   "verschluesselt": true
+  }
+ }
+}

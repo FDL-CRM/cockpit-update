@@ -1,5 +1,11 @@
 [
  {
+  "version": "2026.11.20",
+  "erstellt": "2026-11-26",
+  "hinweise": "kleinere Erweiterungen und bugfixes",
+  "nur_update": true
+ },
+ {
   "version": "2026.11.19",
   "erstellt": "2026-11-20",
   "hinweise": "Neu in Version 2026.11.19",
