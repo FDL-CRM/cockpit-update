@@ -1,0 +1,16 @@
+{
+ "version": "2026.11.21",
+ "erstellt": "2026-12-01",
+ "hinweise": "DEMV Vorgänge besser verstehen",
+ "nur_update": true,
+ "veroeffentlicht": "2026-12-01T15:26:15",
+ "dateien": {
+  "update": {
+   "datei": "Cockpit-Update-2026.11.21.zip.enc",
+   "url": "https://raw.githubusercontent.com/FDL-CRM/cockpit-update/main/pakete/2026.11.21/Cockpit-Update-2026.11.21.zip.enc",
+   "sha256": "e9333214e0f59a4825608f6b16088716efb5b67481a132f6425e12ba179c118e",
+   "bytes": 1125280,
+   "verschluesselt": true
+  }
+ }
+}
