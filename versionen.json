@@ -1,5 +1,11 @@
 [
  {
+  "version": "2026.12.1",
+  "erstellt": "2026-12-03",
+  "hinweise": "Cockpit 2026.12.1",
+  "nur_update": false
+ },
+ {
   "version": "2026.11.21",
   "erstellt": "2026-12-01",
   "hinweise": "Abbruch bei Update, diverse kleine Verbesserungen",
