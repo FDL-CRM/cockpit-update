@@ -1,5 +1,11 @@
 [
  {
+  "version": "2026.12.4",
+  "erstellt": "2026-12-10",
+  "hinweise": "- Private Office: Familien stumm schalten (Akte → „Familie bearbeiten\") – sie erscheinen dann in keiner Liste, Frist oder Kennzahl; wieder aktivieren unter Familien → „Stumm geschaltet\".",
+  "nur_update": true
+ },
+ {
   "version": "2026.12.1",
   "erstellt": "2026-12-03",
   "hinweise": "Cockpit 2026.12.1",
