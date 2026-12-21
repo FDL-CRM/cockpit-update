@@ -1,15 +1,15 @@
 {
- "version": "2026.12.4",
- "erstellt": "2026-12-10",
- "hinweise": "- Private Office: Familien stumm schalten (Akte → „Familie bearbeiten\") – sie erscheinen dann in keiner Liste, Frist oder Kennzahl; wieder aktivieren unter Familien → „Stumm geschaltet\".",
+ "version": "2026.12.6",
+ "erstellt": "2026-12-21",
+ "hinweise": "Freigabe: Neuer Punkt neben „Heute\". Der Agent bereitet vor, du sagst Ja, Ändern oder Nein. Hinaus geht nur, was dort freigegeben wird.",
  "nur_update": true,
- "veroeffentlicht": "2026-12-10T07:51:41",
+ "veroeffentlicht": "2026-12-21T09:02:30",
  "dateien": {
   "update": {
-   "datei": "Cockpit-Update-2026.12.4.zip.enc",
-   "url": "https://raw.githubusercontent.com/FDL-CRM/cockpit-update/main/pakete/2026.12.4/Cockpit-Update-2026.12.4.zip.enc",
-   "sha256": "03348fd448ecefe74ef89345d214b6db2ee16d161659ab5e2471dfa615ab56d9",
-   "bytes": 1244128,
+   "datei": "Cockpit-Update-2026.12.6.zip.enc",
+   "url": "https://raw.githubusercontent.com/FDL-CRM/cockpit-update/main/pakete/2026.12.6/Cockpit-Update-2026.12.6.zip.enc",
+   "sha256": "ebd436052a3b0c91875c6167d38acc4849c8614e47119dc535aaaec77d871745",
+   "bytes": 1301280,
    "verschluesselt": true
   }
  }

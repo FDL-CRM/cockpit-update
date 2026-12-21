@@ -1,0 +1,16 @@
+{
+ "version": "2026.12.6",
+ "erstellt": "2026-12-21",
+ "hinweise": "Freigabe: Neuer Punkt neben „Heute\". Der Agent bereitet vor, du sagst Ja, Ändern oder Nein. Hinaus geht nur, was dort freigegeben wird.",
+ "nur_update": true,
+ "veroeffentlicht": "2026-12-21T09:02:30",
+ "dateien": {
+  "update": {
+   "datei": "Cockpit-Update-2026.12.6.zip.enc",
+   "url": "https://raw.githubusercontent.com/FDL-CRM/cockpit-update/main/pakete/2026.12.6/Cockpit-Update-2026.12.6.zip.enc",
+   "sha256": "ebd436052a3b0c91875c6167d38acc4849c8614e47119dc535aaaec77d871745",
+   "bytes": 1301280,
+   "verschluesselt": true
+  }
+ }
+}

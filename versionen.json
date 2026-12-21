@@ -1,5 +1,11 @@
 [
  {
+  "version": "2026.12.6",
+  "erstellt": "2026-12-21",
+  "hinweise": "Freigabe: Neuer Punkt neben „Heute\". Der Agent bereitet vor, du sagst Ja, Ändern oder Nein. Hinaus geht nur, was dort freigegeben wird.",
+  "nur_update": true
+ },
+ {
   "version": "2026.12.4",
   "erstellt": "2026-12-10",
   "hinweise": "- Private Office: Familien stumm schalten (Akte → „Familie bearbeiten\") – sie erscheinen dann in keiner Liste, Frist oder Kennzahl; wieder aktivieren unter Familien → „Stumm geschaltet\".",
