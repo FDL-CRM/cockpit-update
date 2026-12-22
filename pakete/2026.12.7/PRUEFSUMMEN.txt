@@ -1,0 +1,1 @@
+ae17ebe83ac66ad09eb1d0117a694538a5bfd21f8a8858c80ff8679b817d43ff  Cockpit-Update-2026.12.7.zip.enc
